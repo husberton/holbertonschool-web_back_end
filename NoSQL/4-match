@@ -1,0 +1,2 @@
+// agdf
+db.school.find({"name" : "Holberton school"})
